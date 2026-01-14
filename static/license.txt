@@ -1,0 +1,9 @@
+Elegant Blue Template
+---------------------
+
+This template is free to use for personal and educational purposes.
+
+You may modify and use this template in your projects.
+Do not sell or redistribute without permission.
+
+Created for learning HTML & CSS.

@@ -1,0 +1,36 @@
+{% include 'header.html' %}
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Main Content -->
+        <div class="content">
+            <h3>ADMIN LOGIN</h3>
+            <form action = '/admin_dashboard' method = "post">
+            <hr>
+            <label>Username</label><input type = "text" name = "txtuser">
+            <br>
+            <label>Password</label><input type = "text" name = "txtpass">
+            <br><br>
+        <hr>
+            <input type = "submit" value = "login" class = "btn btn-success">
+         </form>
+           <font color = "red">{{message}}</font>
+        </div>
+
+        <!-- Sidebar (Right Side) -->
+        <div class="sidebar">
+            <h3>Dashboard</h3>
+            <ul>
+                <!--<h1>profile</h1>
+                <img src = '/static/images/admin_photo.jpeg' width = 100px>
+                <li>----------</li>-->
+                <li>----------</li>
+                <li>----------</li>
+                <li>----------</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

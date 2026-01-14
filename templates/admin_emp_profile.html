@@ -1,0 +1,47 @@
+{% include 'admin_header.html' %}
+<!-- Main Layout -->
+    <div class="container">
+
+        <!-- Main Content -->
+        <div class="content">
+            <h2>EMPLOYEE PROFILE</h2>
+            {% for n in recordlist %}
+        <form action = "/admin_emp_update" method = "post">
+            Emp Id <input type = "text" value = {{n[0]}} name = "txtId" class = "form-control">
+            <br>
+            Name <input type = "text" value = {{n[1]}}  name = "txtName" class = "form-control">
+            <br>
+            Email <input type = "text" value = {{n[2]}}  name = "txtEmail" class = "form-control">
+            <br>
+            Mobile No<input type = "text" value = {{n[3]}} name = "txtMobile" class = "form-control">
+
+            <br>
+            Designation <input type = "text" value = {{n[4]}}  name = "txtDesignation" class = "form-control">
+            <br>
+            Salary <input type = "text"  value = {{n[5]}} name = "txtSalary" class = "form-control">
+            <br>
+            <input type = "submit" value = "UPDATE" class = "btn btn-success">
+            &nbsp; &nbsp; &nbsp;
+            <a href = "/admin_emp_delete?id={{n[0]}}"  class = "btn btn-danger">DELETE</a>
+        </form>
+            {% endfor %}
+
+        </div>
+
+        <!-- Sidebar (Right Side) -->
+        <div class="sidebar">
+            <h3>dashboard</h3>
+            <ul>
+                <h1>Profile</h1>
+                <img src = '/static/images/admin_photo.jpeg'>
+                <li>----------</li>
+                <li>----------</li>
+                <li>----------</li>
+                <li>----------</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
